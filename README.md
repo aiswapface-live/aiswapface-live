@@ -1,10 +1,17 @@
 # AISwapFace Team
 
-We build AISwapFace, a browser-based real-time webcam face swap tool for creators, streamers and supported video calls. Choose a preset face or a reference portrait you have permission to use, see the live result and capture the output in OBS. AI processing runs in the cloud, so you can get started without installing a desktop client or using a dedicated local GPU.
+We build **AISwapFace**, a browser-based real-time AI webcam face swap tool for creators and streamers. Cloud GPUs handle the AI processing, so a dedicated local GPU or desktop client is not required. Flash supports up to 720p and Pro up to 1080p.
 
-## Official resources
+## Quick start
 
-- [AISwapFace](https://aiswapface.live/) — the live webcam tool.
-- [OBS face swap guide](https://aiswapface.live/guides/obs-face-swap) — how to capture the output window, set up OBS Virtual Camera and troubleshoot common capture issues.
+1. Open [AISwapFace](https://aiswapface.live/), sign in and choose a preset face or a reference portrait you have permission to use.
+2. Start a live webcam session and preview the result in your browser.
+3. Select **Pop out for OBS** to capture the output window in OBS Studio. Use OBS Virtual Camera for supported video-call apps.
 
-This special profile repository contains our team introduction and public documentation links. The AISwapFace application source code is not included here.
+## Guides & resources
+
+- [OBS face swap guide](https://aiswapface.live/guides/obs-face-swap) — window capture, virtual camera setup and troubleshooting.
+- [Face swap for video calls](https://aiswapface.live/guides/face-swap-for-video-calls) — setup for Zoom, Google Meet, Teams and Discord.
+- [Face swap without a dedicated GPU](https://aiswapface.live/guides/face-swap-without-gpu) — how cloud processing works and what you need to get started.
+
+Use only faces you have permission to use. This profile repository contains our public team introduction and documentation links; it does not contain the AISwapFace application source code.
